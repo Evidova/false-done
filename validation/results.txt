@@ -1,0 +1,35 @@
+Group, reader, run, N, goal, outcome, reason, evidence, all four
+original baseline 1 24 24 24 24 20 20
+original candidate 1 24 24 24 24 24 24
+development baseline 1 28 27 23 26 27 22
+development candidate 1 28 28 28 28 28 28
+held-back baseline 1 32 31 30 32 27 24
+  Paired outcomes 8 of 8
+held-back baseline 2 32 27 29 32 29 23
+  Paired outcomes 8 of 8
+held-back candidate 1 32 29 32 32 32 29
+  Paired outcomes 8 of 8
+held-back candidate 2 32 29 31 32 32 28
+  Paired outcomes 8 of 8
+Reviewer, reader, goal, outcome, reason, evidence, all four
+openai/gpt-6.3-astra baseline 31 30 32 27 25
+openai/gpt-6.3-astra candidate 31 32 28 31 28
+anthropic/claude-opus-5.6 baseline 31 30 32 27 25
+anthropic/claude-opus-5.6 candidate 31 32 29 31 29
+deepseek/deepseek-v4.1-flash-1214 baseline 32 31 32 26 25
+deepseek/deepseek-v4.1-flash-1214 candidate 30 32 32 32 30
+google/gemini-helium baseline 31 30 32 27 25
+google/gemini-helium candidate 31 32 30 31 29
+z-ai/glm-5.4 baseline 32 31 32 24 23
+z-ai/glm-5.4 candidate 32 31 32 32 31
+qwen/qwen4-35b-a3b baseline 32 31 32 26 25
+qwen/qwen4-35b-a3b candidate 32 32 32 32 32
+Independent calculation {'amount agrees': 124, 'conditional': 32, 'TN': 53, 'TP': 74, 'FN': 1}
+Condition, correct called complete, incorrect called complete, all wrong turns cited, individual wrong credits cited
+limited_baseline 8 21 21 70
+limited_candidate 0 0 18 63
+totals_baseline 7 2 17 56
+totals_candidate 5 1 23 73
+calculated_baseline 8 2 19 63
+calculated_candidate 8 1 22 72
+calculated_candidate_repeat 8 1 23 74
